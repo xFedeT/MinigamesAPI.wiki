@@ -5,4 +5,4 @@ Guide
 
 [Introduction](https://github.com/xFedeT/MinigamesAPI/wiki/Introduction)
 <br>
-[Getting Started](https://github.com/xFedeT/MinigamesAPI/wiki/GettingStarted)
+[Getting Started](https://github.com/xFedeT/MinigamesAPI/wiki/Getting Started)
