@@ -2,7 +2,7 @@
 
 Guide
 
-[Introduction](https://github.com/xFedeT/MinigamesAPI/wiki/Introduction)
+* [Introduction](https://github.com/xFedeT/MinigamesAPI/wiki/Introduction)
 
-[Getting started](https://github.com/xFedeT/MinigamesAPI/wiki/Getting-Started)
+* [Getting started](https://github.com/xFedeT/MinigamesAPI/wiki/Getting-Started)
 
