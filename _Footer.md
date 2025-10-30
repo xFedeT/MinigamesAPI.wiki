@@ -1,5 +1,3 @@
----
-
 **MinigamesAPI** the powerful and flexible Minecraft plugin API/framework designed for creating custom minigames with ease.
 
 - **Repository:** https://github.com/xFedeT/MinigamesAPI
