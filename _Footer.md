@@ -2,6 +2,6 @@
 
 - **Repository:** https://github.com/xFedeT/MinigamesAPI
 - **Issue Tracker:** https://github.com/xFedeT/MinigamesAPI/issues
-- **License:** MIT
+- **License:** [MIT](https://github.com/xFedeT/MinigamesAPI/blob/main/LICENSE.md)
 
 Developed with ❤️ for the Minecraft Developers community.
